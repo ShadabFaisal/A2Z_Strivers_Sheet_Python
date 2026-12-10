@@ -1,5 +1,5 @@
 class Solution:
-    def findFirstOccurence(self, arr: list[int], n: int, x:int):
+    def findFirstOccurence(self, arr: list[int], n: int, x:int)->int:
         low=0
         high=n-1
         first=-1
@@ -16,7 +16,7 @@ class Solution:
 
         return first
 
-    def findLastOccurence(self, arr: list[int], n: int, x:int):
+    def findLastOccurence(self, arr: list[int], n: int, x:int)->int:
         low=0
         high=n-1
         last=-1
